@@ -1,0 +1,39 @@
+{
+  "mapping": [
+    {
+      "step_number": 1,
+      "title": "Slide out the electronics drawer",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 2,
+      "title": "Remove the bottom circuit board",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 3,
+      "title": "Detach the sample clips",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 4,
+      "title": "Detach the X, Y, Z motors",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 5,
+      "title": "Dismount the condenser arm and dovetail to detach the illumination assembly",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 6,
+      "title": "Dismount the optics and the microscope",
+      "matched_meshes": []
+    },
+    {
+      "step_number": 7,
+      "title": "Remove the mounting nuts",
+      "matched_meshes": []
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "parsed_steps": [
+    {
+      "step_number": 1010,
+      "raw_title": "Drain & remove breather plug",
+      "action": "remove",
+      "target_assembly": "housing",
+      "target_components": [
+        "breather/filler plug",
+        "residual oil",
+        "sight glass",
+        "metal swarf"
+      ],
+      "fasteners_hardware": [
+        "breather/filler plug"
+      ],
+      "spatial_cues": "top of the housing, output flange facing operator"
+    },
+    {
+      "step_number": 1020,
+      "raw_title": "Remove front cover flange bolts",
+      "action": "Remove",
+      "target_assembly": "front cover flange",
+      "target_components": [],
+      "fasteners_hardware": [
+        "M6 hex head bolts"
+      ],
+      "spatial_cues": "front cover flange, outer bolt circle, raised boss, criss-cross pattern"
+    },
+    {
+      "step_number": 1030,
+      "raw_title": "Extract locating dowel pins",
+      "action": "Extract",
+      "target_assembly": "front cover mating face",
+      "target_components": [
+        "locating dowel pins"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "front cover mating face"
+    },
+    {
+      "step_number": 2010,
+      "raw_title": "Remove drive-end front bearing cap",
+      "action": "Remove",
+      "target_assembly": "drive end (A-side)",
+      "target_components": [
+        "FRONT bearing retainer cap"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "drive end (A-side), nearest the input pinion, FRONT"
+    },
+    {
+      "step_number": 2020,
+      "raw_title": "Remove drive-end rear bearing cap",
+      "action": "Remove",
+      "target_assembly": "drive end",
+      "target_components": [
+        "REAR bearing retainer cap",
+        "shim pack"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "REAR, same (drive) end"
+    },
+    {
+      "step_number": 2030,
+      "raw_title": "Free the A-side mid-ring bolts",
+      "action": "Remove",
+      "target_assembly": "drive end",
+      "target_components": [],
+      "fasteners_hardware": [
+        "mid-ring retaining bolts"
+      ],
+      "spatial_cues": "A-side, mid bolt circle, z-mid row, drive end"
+    },
+    {
+      "step_number": 2040,
+      "raw_title": "Replace drive-end front oil seal",
+      "action": "Replace",
+      "target_assembly": "drive-end front bore",
+      "target_components": [
+        "radial oil seal (Simmering type)",
+        "new seal GBX-OS-124-B",
+        "Old 0-ring"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "drive-end front bore, flush to 0.5 mm below face"
+    },
+    {
+      "step_number": 2050,
+      "raw_title": "Withdraw input shaft & pinions",
+      "action": "Withdraw",
+      "target_assembly": "case web",
+      "target_components": [
+        "input shaft",
+        "input pinions"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "toward the drive end"
+    },
+    {
+      "step_number": 2060,
+      "raw_title": "Remove input circlips & thrust washers",
+      "action": "Remove",
+      "target_assembly": "upper bores",
+      "target_components": [
+        "bronze thrust washers"
+      ],
+      "fasteners_hardware": [
+        "internal circlips (DIN 472)"
+      ],
+      "spatial_cues": "upper bores"
+    },
+    {
+      "step_number": 3010,
+      "raw_title": "Remove rear ring bolts",
+      "action": "Remove",
+      "target_assembly": "rear bolt ring",
+      "target_components": [],
+      "fasteners_hardware": [
+        "hex bolts",
+        "bonded washer"
+      ],
+      "spatial_cues": "rear bolt ring, rear cover row, opposite the front flange"
+    },
+    {
+      "step_number": 3020,
+      "raw_title": "Remove socket cap screws",
+      "action": "Remove",
+      "target_assembly": "case split line",
+      "target_components": [],
+      "fasteners_hardware": [
+        "DIN 912 socket head cap screws (5 mm hex)"
+      ],
+      "spatial_cues": "case split line"
+    },
+    {
+      "step_number": 3030,
+      "raw_title": "Split housing halves",
+      "action": "Split",
+      "target_assembly": "housing halves",
+      "target_components": [
+        "upper half",
+        "layshafts"
+      ],
+      "fasteners_hardware": [
+        "jacking screws"
+      ],
+      "spatial_cues": "cast bosses, split line"
+    },
+    {
+      "step_number": 3040,
+      "raw_title": "Lift out layshaft assemblies",
+      "action": "Lift out",
+      "target_assembly": "lower half",
+      "target_components": [
+        "layshaft (countershaft) assemblies",
+        "A-side shafts",
+        "B-side shafts"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "lower half"
+    },
+    {
+      "step_number": 3050,
+      "raw_title": "Strip cluster & helical gears",
+      "action": "Strip",
+      "target_assembly": "shafts",
+      "target_components": [
+        "cluster gear blocks",
+        "helical reduction gears",
+        "tooth flanks"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "gear-to-shaft clocking"
+    },
+    {
+      "step_number": 3060,
+      "raw_title": "Replace needle bearings",
+      "action": "Replace",
+      "target_assembly": "case webs",
+      "target_components": [
+        "needle roller bearing cages",
+        "new cages"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "case webs, depth of 2.5 mm"
+    },
+    {
+      "step_number": 3070,
+      "raw_title": "Renew snap rings, shims & sleeves",
+      "action": "Renew",
+      "target_assembly": "assembly",
+      "target_components": [
+        "adjusting shim",
+        "distance sleeves",
+        "Shim pack"
+      ],
+      "fasteners_hardware": [
+        "external snap rings"
+      ],
+      "spatial_cues": ""
+    },
+    {
+      "step_number": 4010,
+      "raw_title": "Remove coupling flange & key",
+      "action": "Remove",
+      "target_assembly": "output shaft",
+      "target_components": [
+        "coupling flange"
+      ],
+      "fasteners_hardware": [
+        "parallel shaft keys (DIN 6885)"
+      ],
+      "spatial_cues": "taper, keyways, seal face"
+    },
+    {
+      "step_number": 4020,
+      "raw_title": "Withdraw output shaft & spur gear",
+      "action": "Withdraw",
+      "target_assembly": "output end",
+      "target_components": [
+        "output shaft",
+        "output spur gears",
+        "gear rim"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "toward the B-side"
+    },
+    {
+      "step_number": 4030,
+      "raw_title": "Replace B-side bearings & seals",
+      "action": "Replace",
+      "target_assembly": "output end",
+      "target_components": [
+        "cylindrical roller bearings",
+        "radial oil seals",
+        "output-end bearing caps",
+        "new gaskets"
+      ],
+      "fasteners_hardware": [],
+      "spatial_cues": "output end, B-side"
+    }
+  ]
+}
